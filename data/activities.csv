@@ -1,5 +1,5 @@
 id,name,start_date,distance_km,moving_time_min,elevation_m,type,average_speed_kmh,pr_count,kudos
-21443077493,Morning Weight Training,2026-12-23 10:38:35+00:00,0.0,30.816666666666666,0.0,root='WeightTraining',0.0,0,10
+21443077493,Morning Weight Training,2026-12-23 10:38:35+00:00,0.0,30.816666666666666,0.0,root='WeightTraining',0.0,0,11
 21406063553,Morning Run,2026-12-20 07:39:58+00:00,11.7493,75.96666666666667,9.0,root='Run',9.2808,0,19
 21395413463,Morning Run,2026-12-19 07:38:04+00:00,17.403599999999997,115.61666666666666,33.9,root='Run',9.032399999999999,0,23
 21390625166,Morning Weight Training,2026-12-18 08:47:55+00:00,0.0,41.13333333333333,0.0,root='WeightTraining',0.0,0,14
